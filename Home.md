@@ -51,6 +51,30 @@ Follow the steps below to connect the "J'arrive" system. Advice the picture for 
 ![alt tag](https://github.com/ellak-monades-aristeias/Jarrive/blob/master/HarwareConnection.png)
 
 
-<h1>Social Media</h1>
+<h1>How it works in the arduino</h1>
 
-[See the system J'arrive working on an arduino](https://youtu.be/F1wHzmf45iw)
+The Arduino starts and setup the bluetooth through the appropriate AT commands. The Arduino tries in the loop to send a question to the device. If there is no response then assumes that the device is absent so it closes the light and the air-conditioning system. If there is a certain answer to a specific question then the Arduino assumes that the device is present. So it starts the lighting (with dimming effect) and after a while it also turns on the air-conditioning system.
+
+The Arduino code also has a watchdog timer in order to reset after a while (with no data response) the bluetooth.
+
+
+<h1>Mobile/Smartphone App</h1>
+This app scan for bluetooth Jarrive system and list the device. By clicking on the listed device the connection is established. Every time the arduino sends a certain byte the smartphone sends back a certain answer. That let the Jarrive system know that the smartphone is in the range.
+
+<h1>Installation Instructions</h1>
+The Application was developed with javascript and HTML technologies
+
+Steps for handling the code. Refer to this [link](https://www.visualstudio.com/en-us/features/mobile-app-development-vs.aspx) for further information.
+
+1. Install the Visual Studio .NET 2015 (express edition)
+2. Install the Cross Platform Mobile Development
+3. Create a solution for cordova application
+4. Install this [plugin](https://github.com/don/cordova-plugin-ble-central)
+5. Copy the filed provided to the www folder in the solution path.
+
+
+<h2>for Android Devices</h2>
+Connect the android device and deploy
+
+<h2>for iOS Devices</h1>
+Use the guide [here](http://blogs.msdn.com/b/visualstudio/archive/2014/12/04/ios-build-amp-debugging-with-the-visual-studio-tools-for-apache-cordova.aspx) to deploy the project for iOS devices
