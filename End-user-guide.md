@@ -1,1 +1,3 @@
-page 2
+<h1>Mobile/Smartphone App</h1>
+This app scan for bluetooth Jarrive system and list the device. By clicking on the listed device the connection is established. Every time the arduino sends a certain byte the smartphone sends back a certain answer. That let the Jarrive system know that the smartphone is in the range.
+The smartphone apps can be found [here](https://github.com/ellak-monades-aristeias/Jarrive/tree/master/Jarrive%20%5BmobileApp%5D/bin)
