@@ -62,3 +62,7 @@ The Arduino code also has a watchdog timer in order to reset after a while (with
 This app scan for bluetooth Jarrive system and list the device. By clicking on the listed device the connection is established. Every time the arduino sends a certain byte the smartphone sends back a certain answer. That let the Jarrive system know that the smartphone is in the range.
 
 
+<h1>What to do next</h1>
+
+* [End user guide](https://github.com/ellak-monades-aristeias/Jarrive/wiki/End-user-guide)
+* [Developer Guide](https://github.com/ellak-monades-aristeias/Jarrive/wiki/Developer-Guide)
