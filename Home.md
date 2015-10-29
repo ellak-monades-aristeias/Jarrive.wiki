@@ -77,4 +77,5 @@ Steps for handling the code. Refer to this [link](https://www.visualstudio.com/e
 Connect the android device and deploy
 
 <h2>for iOS Devices</h1>
-Use the guide [here](http://blogs.msdn.com/b/visualstudio/archive/2014/12/04/ios-build-amp-debugging-with-the-visual-studio-tools-for-apache-cordova.aspx) to deploy the project for iOS devices.
+Use the guide below to deploy the project for iOS devices.
+[Find the guide here](http://blogs.msdn.com/b/visualstudio/archive/2014/12/04/ios-build-amp-debugging-with-the-visual-studio-tools-for-apache-cordova.aspx)
